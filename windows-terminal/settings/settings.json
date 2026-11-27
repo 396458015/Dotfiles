@@ -6,6 +6,22 @@
         {
             "command":
             {
+                "action": "sendInput",
+                "input": "\u001b[D"
+            },
+            "id": "User.sendInput.5AD15B74"
+        },
+        {
+            "command":
+            {
+                "action": "newTab",
+                "profile": "{73982e5f-0f72-44d8-88de-33167770ae51}"
+            },
+            "id": "User.newTab.C6855C1C"
+        },
+        {
+            "command":
+            {
                 "action": "adjustOpacity",
                 "opacity": 25,
                 "relative": true
@@ -19,22 +35,6 @@
                 "input": "\u001b[C"
             },
             "id": "User.sendInput.86D5A3"
-        },
-        {
-            "command":
-            {
-                "action": "sendInput",
-                "input": "\u001b[D"
-            },
-            "id": "User.sendInput.5AD15B74"
-        },
-        {
-            "command":
-            {
-                "action": "newTab",
-                "profile": "{73982e5f-0f72-44d8-88de-33167770ae51}"
-            },
-            "id": "User.newTab.C6855C1C"
         },
         {
             "command":
@@ -110,20 +110,20 @@
     "keybindings":
     [
         {
-            "id": "User.sendInput.F8A79DCB",
-            "keys": "ctrl+enter"
-        },
-        {
             "id": null,
             "keys": "alt+shift+up"
         },
         {
-            "id": "User.sendInput.8882FD6D",
-            "keys": "shift+enter"
+            "id": "User.sendInput.F8A79DCB",
+            "keys": "ctrl+enter"
         },
         {
             "id": "User.sendInput.86D5A3",
             "keys": "alt+l"
+        },
+        {
+            "id": "User.sendInput.8882FD6D",
+            "keys": "shift+enter"
         },
         {
             "id": null,
@@ -132,10 +132,6 @@
         {
             "id": "Terminal.ToggleFocusMode",
             "keys": "f9"
-        },
-        {
-            "id": null,
-            "keys": "ctrl+numpad0"
         },
         {
             "id": null,
@@ -150,12 +146,12 @@
             "keys": "ctrl+shift+pgdn"
         },
         {
-            "id": "User.sendInput.5AD15B74",
-            "keys": "alt+h"
+            "id": null,
+            "keys": "ctrl+numpad0"
         },
         {
             "id": null,
-            "keys": "ctrl+shift+comma"
+            "keys": "ctrl+shift+5"
         },
         {
             "id": null,
@@ -163,7 +159,11 @@
         },
         {
             "id": null,
-            "keys": "ctrl+shift+5"
+            "keys": "ctrl+shift+comma"
+        },
+        {
+            "id": "User.sendInput.5AD15B74",
+            "keys": "alt+h"
         },
         {
             "id": "Terminal.ResizePaneUp",
@@ -179,6 +179,10 @@
         },
         {
             "id": null,
+            "keys": "ctrl+alt+1"
+        },
+        {
+            "id": null,
             "keys": "alt+shift+left"
         },
         {
@@ -190,20 +194,16 @@
             "keys": "alt+6"
         },
         {
-            "id": null,
-            "keys": "ctrl+alt+1"
-        },
-        {
-            "id": "User.newTab.C6855C1C",
-            "keys": "alt+m"
+            "id": "Terminal.FindText",
+            "keys": "ctrl+shift+f"
         },
         {
             "id": null,
             "keys": "ctrl+comma"
         },
         {
-            "id": "Terminal.FindText",
-            "keys": "ctrl+shift+f"
+            "id": "User.newTab.C6855C1C",
+            "keys": "alt+m"
         },
         {
             "id": null,
@@ -222,20 +222,24 @@
             "keys": "ctrl+tab"
         },
         {
-            "id": "Terminal.CopyToClipboard",
-            "keys": "ctrl+c"
-        },
-        {
             "id": null,
             "keys": "ctrl+shift+d"
+        },
+        {
+            "id": "Terminal.MoveFocusUp",
+            "keys": "ctrl+shift+k"
         },
         {
             "id": null,
             "keys": "ctrl+shift+tab"
         },
         {
-            "id": "Terminal.MoveFocusUp",
-            "keys": "ctrl+shift+k"
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": null,
+            "keys": "alt+f"
         },
         {
             "id": null,
@@ -247,15 +251,7 @@
         },
         {
             "id": null,
-            "keys": "alt+f"
-        },
-        {
-            "id": null,
             "keys": "ctrl+shift+w"
-        },
-        {
-            "id": null,
-            "keys": "ctrl+insert"
         },
         {
             "id": null,
@@ -263,15 +259,11 @@
         },
         {
             "id": null,
+            "keys": "ctrl+insert"
+        },
+        {
+            "id": null,
             "keys": "enter"
-        },
-        {
-            "id": "Terminal.DuplicatePaneAuto",
-            "keys": "alt+shift+d"
-        },
-        {
-            "id": "Terminal.OpenNewTab",
-            "keys": "alt+n"
         },
         {
             "id": null,
@@ -280,6 +272,14 @@
         {
             "id": "Terminal.ScrollUp",
             "keys": "ctrl+shift+i"
+        },
+        {
+            "id": "Terminal.OpenNewTab",
+            "keys": "alt+n"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
         },
         {
             "id": null,
@@ -323,19 +323,19 @@
         },
         {
             "id": null,
-            "keys": "ctrl+shift+home"
-        },
-        {
-            "id": null,
             "keys": "ctrl+shift+7"
         },
         {
             "id": null,
-            "keys": "alt+shift+right"
+            "keys": "ctrl+shift+home"
         },
         {
             "id": null,
             "keys": "ctrl+alt+5"
+        },
+        {
+            "id": null,
+            "keys": "alt+shift+right"
         },
         {
             "id": null,
@@ -358,12 +358,12 @@
             "keys": "ctrl+numpad_minus"
         },
         {
-            "id": null,
-            "keys": "ctrl+numpad_plus"
-        },
-        {
             "id": "User.sendInput.4B548C6C",
             "keys": "alt+k"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+numpad_plus"
         },
         {
             "id": null,
@@ -378,16 +378,16 @@
             "keys": "ctrl+alt+3"
         },
         {
-            "id": null,
-            "keys": "ctrl+alt+4"
+            "id": "User.adjustOpacity.6DBF98E3",
+            "keys": "ctrl+shift+minus"
         },
         {
             "id": null,
             "keys": "ctrl+alt+7"
         },
         {
-            "id": "User.adjustOpacity.6DBF98E3",
-            "keys": "ctrl+shift+minus"
+            "id": null,
+            "keys": "ctrl+alt+4"
         },
         {
             "id": null,
@@ -398,12 +398,12 @@
             "keys": "ctrl+alt+8"
         },
         {
-            "id": "Terminal.MoveFocusDown",
-            "keys": "ctrl+shift+j"
-        },
-        {
             "id": "Terminal.SwitchToTab7",
             "keys": "alt+8"
+        },
+        {
+            "id": "Terminal.MoveFocusDown",
+            "keys": "ctrl+shift+j"
         },
         {
             "id": "Terminal.SwitchToTab2",
@@ -500,6 +500,7 @@
                 "useAcrylic": true
             },
             {
+                "background": "#303446",
                 "colorScheme": "colors_normal",
                 "commandline": "C:\\Users\\ThinkPad\\scoop\\apps\\pwsh\\current\\pwsh.exe",
                 "cursorShape": "filledBox",
