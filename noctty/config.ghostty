@@ -35,7 +35,7 @@ window-show-tab-bar = never
 background-opacity = 0.99
 
 # 非焦点窗格的不透明度
-unfocused-split-opacity = 0.875
+unfocused-split-opacity = 0.6
 # }}}
 
 # {{{ 4. 终端配色：colors_normal
