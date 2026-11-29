@@ -1559,3 +1559,30 @@ end
     },
 -- }}}
    #+END_SRC
+
+
+** 396458015/imeflow.nvim
+   #+BEGIN_SRC lua
+    -- {{{ 396458015/imeflow.nvim
+    {
+        "396458015/imeflow.nvim",
+        -- event = "InsertEnter",  -- start_enabled = true 时启用
+        keys = { { "<F2>", "<cmd>ImeflowToggle<CR>", mode = { "n", "i" }, desc = "Toggle imeflow.nvim" } },
+        opts = {
+            -- WSL2 需要调用 Windows 下的 im-select.exe
+            path = vim.fn.has("unix") == 1
+                and "/mnt/d/Dotfiles/nvim/nvim/support/im-select.exe"
+                or nil,
+            start_enabled = false,
+            VimEnter    = false,
+            InsertEnter = true,  -- 进入 Insert → 中文
+            InsertLeave = true,  -- 离开 Insert → 英文
+            VimLeave    = false,
+        },
+    },
+    -- }}}
+   #+END_SRC
+
+
+
+
